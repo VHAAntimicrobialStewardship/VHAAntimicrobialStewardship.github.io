@@ -1,0 +1,73 @@
+name: Invite SME
+
+on:
+  workflow_dispatch:
+    inputs:
+      username:
+        description: "GitHub username of the person to invite"
+        required: true
+        type: string
+
+env:
+  # Slug of the org team that has Write access to this repo (from the team's URL).
+  SME_TEAM: SMEs
+
+jobs:
+  invite:
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Get app token
+        id: app
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ vars.SME_APP_ID }}
+          private-key: ${{ secrets.SME_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+
+      - name: Send invitation
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ steps.app.outputs.token }}
+          script: |
+            const org = context.repo.owner;
+            const team_slug = process.env.SME_TEAM;
+            const username = context.payload.inputs.username.trim().replace(/^@/, '');
+
+            const report = async (message, failed) => {
+              await core.summary.addHeading(failed ? 'Not invited' : 'Done').addRaw(message).write();
+              if (failed) core.setFailed(message); else core.notice(message);
+            };
+
+            if (!/^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?$/.test(username)) {
+              return report(`"${username}" is not a valid GitHub username. Check the spelling and run again.`, true);
+            }
+
+            let user;
+            try {
+              ({ data: user } = await github.rest.users.getByUsername({ username }));
+            } catch {
+              return report(`No GitHub account named "${username}" was found. Check the spelling and run again.`, true);
+            }
+
+            let isMember = false;
+            try {
+              await github.rest.orgs.checkMembershipForUser({ org, username });
+              isMember = true;
+            } catch {}
+
+            if (isMember) {
+              await github.rest.teams.addOrUpdateMembershipForUserInOrg({ org, team_slug, username, role: 'member' });
+              return report(`${user.login} was already in the organization and has been added to the SME team. No further action needed.`);
+            }
+
+            const { data: team } = await github.rest.teams.getByName({ org, team_slug });
+            try {
+              await github.rest.orgs.createInvitation({ org, invitee_id: user.id, role: 'direct_member', team_ids: [team.id] });
+            } catch (e) {
+              if (e.status === 422) {
+                return report(`${user.login} already has a pending invitation. Ask them to accept it at https://github.com/orgs/${org}/invitation`);
+              }
+              throw e;
+            }
+            return report(`Invitation sent to ${user.login}. They will get an email from GitHub; they can also accept at https://github.com/orgs/${org}/invitation`);

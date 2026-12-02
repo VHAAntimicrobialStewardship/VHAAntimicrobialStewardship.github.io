@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 
 node_modules/
+reports/wave2-new-page-review-v2.xlsx
+reports/wave2-new-page-review.xlsx
