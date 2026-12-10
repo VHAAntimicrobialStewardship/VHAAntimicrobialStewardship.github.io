@@ -2976,10 +2976,10 @@
       "Name": "bone-joint-muscle-infections",
       "Term1": "BONE-JOINT-MUSCLE-INFECTIONS (Navigation)",
       "Term2": "",
-      "Text": "# BONE, JOINT, AND MUSCLE INFECTION\n[Septic bursitis](septic-bursitis)\n[Diskitis and vertebral osteomyelitis](vertebral-diskitis-osteom)\n[Osteomyelitis](osteomyelitis)\n[Infections in bone or joint prostheses](pros-joint-bone-infect)\n# Septic arthritis\n[Native joint](septic-arthritis-nat-joint)\n[Prosthetic joint](pros-joint-bone-infect)",
+      "Text": "# BONE, JOINT, AND MUSCLE INFECTION\n\n[Septic bursitis](septic-bursitis)\n[Diskitis and vertebral osteomyelitis](vertebral-diskitis-osteom)\n[Osteomyelitis](osteomyelitis)\n[Infections in bone or joint prostheses](pros-joint-bone-infect)\n\n# Septic arthritis\n\n[Native joint](septic-arthritis-nat-joint)\n[Prosthetic joint](pros-joint-bone-infect)\n\nLast reviewed 12/2026",
       "Inpt": "ORZID2 GMENU BONE JOINT MUSCLE INFECTIONS",
       "LastUpdatedBy": "dfreshwater",
-      "LastUpdated": "2026-10-13",
+      "LastUpdated": "2026-12-10",
       "CmsGroup": "bone-joint-muscle-infections"
     },
     {
