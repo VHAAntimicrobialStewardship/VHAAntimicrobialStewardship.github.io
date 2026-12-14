@@ -929,12 +929,13 @@
       "Name": "epiglottitis",
       "Term1": "Epiglottitis",
       "Term2": "",
-      "Text": "# EPIGLOTTITIS\n\nMaintaining the airway is the key to management. Call ENT service and ask them to see the patient immediately. Blood cultures and epiglottal cultures (in intubated patients) should be used to direct antimicrobial therapy. Empirical therapy should be initiated prior to results of cultures as infection is life threatening and cover for likely pathogens (Moraxella catarrhalis, penicillin resistant S. pneumonia, beta-hemolytic streptococci and possibly Staph. aureus)\n\n---\n\nReferences:\n\n- Mandell chapter: Epiglottitis\n- Rafei et al., Pediatric Clinics 2006, 53.2, 215-242\n- Sanford keyword: Epiglottitis, Supraglottis\n- Up-to-date article: Epiglottis (supraglottis): Management",
+      "Text": "# EPIGLOTTITIS\n\nMaintaining the airway is the key to management. ENT service should see the patient. Blood cultures and epiglottal cultures (in intubated patients) should be used to direct antimicrobial therapy. Empirical therapy should be initiated prior to results of cultures as infection is life threatening and cover for likely pathogens (_Moraxella catarrhalis_, penicillin resistant _S. pneumoniae_, beta-hemolytic streptococci and possibly _S. aureus_)\n\n***\n\nReferences:\n\n- Mandell chapter: Epiglottitis\n- Rafei et al., Pediatric Clinics 2006, 53.2, 215-242\n- Sanford keyword: Epiglottitis, Supraglottis\n- Up-to-date article: Epiglottis (supraglottis): Management",
       "Inpt": "ORZID2 GMENU ABX EPIGLOTTITIS",
       "Outpt": "ORZID3 GMENU EPIGLOTTITIS",
-      "Therapy": "Preferred:\nCeftriaxone 2 gm IV q24h ($) [M] <AND> vancomycin 15 mg/kg IV q 12h ($) [R] for 7 days\n\nAlternative:\n[Assessment of Beta-lactam Reaction](beta-lactam-allergy-assessment)\nLevofloxacin 500 mg IV q24h ($) [R,DI] <AND> vancomycin 15 mg/kg IV q12h ($) [R] for 7 days",
-      "InitialLoaded": "2026-09-14",
-      "CmsGroup": "head-and-neck"
+      "Therapy": "Preferred:\nCeftriaxone 2 gm IV q24h <AND> vancomycin 15 mg/kg IV q 12h [R]\n\nAlternative:\n[Assessment of Beta-lactam Reaction](beta-lactam-allergy-assessment)\nLevofloxacin 500 mg IV q24h [R,DI] <AND> vancomycin 15 mg/kg IV q12h [R]",
+      "CmsGroup": "head-and-neck",
+      "LastUpdatedBy": "dfreshwater",
+      "LastUpdated": "2026-12-14"
     },
     {
       "Name": "erysipelas",
