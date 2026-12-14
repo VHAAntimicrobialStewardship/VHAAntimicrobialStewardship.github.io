@@ -36,13 +36,14 @@
       "Name": "acute-sinusitis",
       "Term1": "Acute sinusitis",
       "Term2": "",
-      "Text": "# ACUTE SINUSITIS\n\n**Most cases of acute sinusitis are viral and resolve within 10 days**. Symptoms (nasal congestion, purulent nasal discharge, and tooth or facial pain) can be treated with decongestants, analgesics, and nasal saline.\n\n## To treat _bacterial_ sinusitis:\n\n## Mild to moderate bacterial sinusitis\n\n1. Symptoms persisting beyond 10 days\n\n< OR >\n\n2. Double-sickening - Symptoms typical of viral upper respiratory infection initially improving for 5-6 days then worsening with new development of fever, headache or increased nasal discharge.\n\n## Severe bacterial sinusitis\n\nSevere signs or symptoms of high fever (>/= 102 degrees Fahrenheit, >/= 39 degrees Celsius) and purulent nasal discharge for 3-4 consecutive days or facial pain lasting for at least 3-4 consecutive days at the beginning of illness.\n\n***\n\nReferences:\n\n- Chow et al, Clinical Infectious Diseases. 2012, 54(8) e72-e112\n- Mandell chapter: Sinusitis\n- Meltzer et al, J Allergy Clin Immunol. 2004, 114(6) S155-S212.\n- Rosenfeld et al, Otolaryngology - Head and Neck Surgery. 2015, 152(4) 598-609\n- Sanford keyword: Sinusitis, Acute, Empiric Therapy\n- Up-To-Date article: Acute sinusitis and rhinosinusitis in adults: Clinical manifestations and diagnosis",
+      "Text": "# ACUTE SINUSITIS\n\n**Most cases of acute sinusitis are viral and resolve within 10 days**. Symptoms (nasal congestion, purulent nasal discharge, and tooth or facial pain) can be treated with decongestants, analgesics, and nasal saline.\n\n## To diagnose _bacterial_ sinusitis:\n\n## Mild to moderate bacterial sinusitis\n\n1. Symptoms persisting beyond 10 days\n\n< OR >\n\n2. Double-sickening - Symptoms typical of viral upper respiratory infection initially improving for 5-6 days then worsening with new development of fever, headache or increased nasal discharge.\n\n## Severe bacterial sinusitis\n\nSevere signs or symptoms of high fever (>/= 102 degrees Fahrenheit, >/= 39 degrees Celsius) and purulent nasal discharge for 3-4 consecutive days or facial pain lasting for at least 3-4 consecutive days at the beginning of illness.\n\n***\n\nReferences:\n\n- Chow et al, Clinical Infectious Diseases. 2012, 54(8) e72-e112\n- Mandell chapter: Sinusitis\n- Meltzer et al, J Allergy Clin Immunol. 2004, 114(6) S155-S212.\n- Rosenfeld et al, Otolaryngology - Head and Neck Surgery. 2015, 152(4) 598-609\n- Sanford keyword: Sinusitis, Acute, Empiric Therapy\n- Up-To-Date article: Acute sinusitis and rhinosinusitis in adults: Clinical manifestations and diagnosis",
       "Inpt": "ORZID2 GMENU ACUTE SINUSITIS",
       "Outpt": "ORZID3 GMENU ACUTE SINUSITIS (OPT)",
       "ERUC": "ORZID GMENU ER/UC ACUTE SINUSITIS",
       "CmsGroup": "head-and-neck",
       "LastUpdatedBy": "dfreshwater",
-      "LastUpdated": "2026-12-14"
+      "LastUpdated": "2026-12-14",
+      "Therapy": "## Treatment:\n\nAmoxicillin-clavulanate 875-125mg PO BID [R]\n\nPenicillin allergic patients:\n\nDoxycycline 100mg PO BID"
     },
     {
       "Name": "adj-exist-therapy",
