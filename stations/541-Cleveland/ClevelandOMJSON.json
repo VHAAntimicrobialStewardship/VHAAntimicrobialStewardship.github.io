@@ -1499,9 +1499,10 @@
       "Inpt": "ORZID2 GMENU LYME CARDIAC DISEASE",
       "Outpt": "ORZID3 GMENU LYME CARDIAC DISEASE",
       "ERUC": "ORZID GMENU ER/UC LYME CARDIAC DISEASE",
-      "Therapy": "## Inpatient\n\n### Treatment of first degree or second-degree heart block\n\nDoxycycline 100 mg PO q12h ($) [DI]\n\nFor pregnant patients or patients with doxycycline allergy:\nAmoxicillin 500 mg PO q8h ($) [R]\n\n### Treatment of third-degree heart block or other manifestation\n\nCeftriaxone 2 gm IV q24h ($) [M]\n\n## Outpatient\n\nTreat for 14 to 21 days. Cardiology consult recommended.\n\n### Treatment of first degree or second-degree heart block\n\nDoxycycline 100 mg PO q12h ($) [DI] for 14 days\n\nFor pregnant patients or patients with doxycycline allergy:\nAmoxicillin 500 mg PO q8h ($) [R] for 14 days\n\n## ER/UC\n\nTreat for 14 to 21 days. Cardiology consult recommended.\n\n### Treatment of first degree or second-degree heart block\n\nDoxycycline 100 mg PO q12h ($) [DI]\n\nFor pregnant patients or patients with doxycycline allergy:\nAmoxicillin 500 mg PO q8h ($) [R]\n\n### Treatment of third-degree heart block or other manifestation\n\nCeftriaxone 2 gm IV once STAT ($) [M]",
-      "InitialLoaded": "2026-09-14",
-      "CmsGroup": "cardiovascular"
+      "Therapy": "## Inpatient\n\n### Treatment of first degree or second-degree heart block\n\nDoxycycline 100 mg PO q12h [DI]\n\n### Treatment of third-degree heart block or other manifestation\n\nCeftriaxone 2 gm IV q24h\n\n## Outpatient\n\nTreat for 14 to 21 days. Cardiology consult recommended.\n\n### Treatment of first degree or second-degree heart block\n\nDoxycycline 100 mg PO q12h [DI] for 14 days\n\n## ER/UC\n\nTreat for 14 to 21 days. Cardiology consult recommended.\n\n### Treatment of first degree or second-degree heart block\n\nDoxycycline 100 mg PO q12h [DI]\n\n### Treatment of third-degree heart block or other manifestation\n\nCeftriaxone 2 gm IV once",
+      "CmsGroup": "cardiovascular",
+      "LastUpdatedBy": "dfreshwater",
+      "LastUpdated": "2026-12-14"
     },
     {
       "Name": "lyme-disease",
